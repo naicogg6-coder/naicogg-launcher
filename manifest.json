@@ -1,5 +1,5 @@
 {
-  "pack_version": 2,
+  "pack_version": 4,
   "minecraft": "26.3",
   "loader": "fabric",
   "launcher_version": "1.0.0",
@@ -141,6 +141,12 @@
       "path": "mods/watermedia-3.0.1-fabric-26.3.jar",
       "sha256": "ca547208a6be0f78e1ae46a34fafce5dd49a0e9028693db7b51ecd1ffff348b4",
       "size": 3331209
+    },
+    {
+      "path": "mods/watermedia_binaries-3.0.1-fabric-26.3.jar",
+      "sha256": "78e02b19484d3295e83b902b54b0cec2cc954327514058722252baa72a67b94f",
+      "size": 152310116,
+      "url": "https://github.com/naicogg6-coder/naicogg-launcher/releases/download/mods-v1/watermedia_binaries-3.0.1-fabric-26.3.jar"
     }
   ],
   "launcher_files": [
