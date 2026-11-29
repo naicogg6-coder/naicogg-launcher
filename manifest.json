@@ -1,5 +1,5 @@
 {
-  "pack_version": 6,
+  "pack_version": 7,
   "minecraft": "26.3",
   "loader": "fabric",
   "launcher_version": "1.0.0",
@@ -89,6 +89,41 @@
       "size": 23
     },
     {
+      "path": "fancymenu_data/browser_audio_settings.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "path": "fancymenu_data/browser_video_settings.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "path": "fancymenu_data/buddy/buddy_leveling_NDMzY2QxMjgtM2VmNC00OGQzLTg3ZDUtZTc0YmIyZTk0Zjk5LTE3OTQ3MTQ5MDgxMTg.json",
+      "sha256": "c79892b2e4d4e3d88bf708dd43000ede9759728a1f612d58acc26b7d984f8b50",
+      "size": 1619
+    },
+    {
+      "path": "fancymenu_data/buddy/buddy_leveling_ZmE5NDgzYWQtYzc3Mi00ZGZlLThhNTgtNTFiZWY1ZWM5MTcwLTE3OTQ3MTQ4NzM5MTM.json",
+      "sha256": "c79892b2e4d4e3d88bf708dd43000ede9759728a1f612d58acc26b7d984f8b50",
+      "size": 1619
+    },
+    {
+      "path": "fancymenu_data/buddy/buddy_save_NDMzY2QxMjgtM2VmNC00OGQzLTg3ZDUtZTc0YmIyZTk0Zjk5LTE3OTQ3MTQ5MDgxMTg.json",
+      "sha256": "900fb5b29b34dc484f9101d2a84bfe13c3dc5e0a8c9b5dcd0500b56453dc7fb2",
+      "size": 380
+    },
+    {
+      "path": "fancymenu_data/buddy/buddy_save_ZmE5NDgzYWQtYzc3Mi00ZGZlLThhNTgtNTFiZWY1ZWM5MTcwLTE3OTQ3MTQ4NzM5MTM.json",
+      "sha256": "900fb5b29b34dc484f9101d2a84bfe13c3dc5e0a8c9b5dcd0500b56453dc7fb2",
+      "size": 380
+    },
+    {
+      "path": "fancymenu_data/last_world.fmdata",
+      "sha256": "21b9907f842fec38df4b19c8e3de5e27887512ca30f022b9f0f0849dde0542c3",
+      "size": 66
+    },
+    {
       "path": "mods/creepers-1.0.0.jar",
       "sha256": "abf674dd3d9479d6fec98d1583fbd74731f6caa2334c60ef105c1b2d34f9f583",
       "size": 173343
@@ -140,8 +175,8 @@
     },
     {
       "path": "mods/modmenumobs-1.0.0.jar",
-      "sha256": "efd1c95970f646462d4cc193c4e8e2fa4cc4e216ee7519df3a2ccbef92858c87",
-      "size": 73833
+      "sha256": "e6aa5c7ec32dadae6ed3be4369eccfac901d45e8ea2307889e45c1cc058733d4",
+      "size": 79480
     },
     {
       "path": "mods/modtortugaazombie-1.0.0.jar",
@@ -171,8 +206,8 @@
     },
     {
       "path": "mods/spectatordeathmsg-1.0.0.jar",
-      "sha256": "6e4c6dbd8fd942b823840f9726115154718c2a3d0398a461dabad913a27151bb",
-      "size": 4731354
+      "sha256": "eef3b3b1e885de8ee9dfb0f8243fdbd897895e37df43b2f4ff8fa09f0487b3bd",
+      "size": 4729901
     },
     {
       "path": "mods/tambaleo-1.0.0.jar",
