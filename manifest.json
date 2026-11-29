@@ -1,5 +1,5 @@
 {
-  "pack_version": 8,
+  "pack_version": 9,
   "minecraft": "26.3",
   "loader": "fabric",
   "launcher_version": "1.0.0",
@@ -190,8 +190,8 @@
     },
     {
       "path": "mods/ruleta-1.0.0.jar",
-      "sha256": "1676ef642178cecc1e99bc0ffd049fd7ff34001ede69dda3e20cf1a9563947d8",
-      "size": 134611942,
+      "sha256": "5a1224002b9ca835d0e7ce71bce42ad11139dee0bfddf487cca3ebfc2dd85172",
+      "size": 134613476,
       "url": "https://github.com/naicogg6-coder/naicogg-launcher/releases/download/mods-v1/ruleta-1.0.0.jar"
     },
     {
