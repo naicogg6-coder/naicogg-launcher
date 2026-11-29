@@ -1,5 +1,5 @@
 {
-  "pack_version": 4,
+  "pack_version": 6,
   "minecraft": "26.3",
   "loader": "fabric",
   "launcher_version": "1.0.0",
@@ -29,8 +29,9 @@
     },
     {
       "path": "config/fancymenu/options.txt",
-      "sha256": "bb0cebafc9b0a42caa1028049d5a889a925b94a32a9a533222760449c60cdb86",
-      "size": 4573
+      "sha256": "04293aaea2a76348ae9a82ef51070aae2481713242bfcc34a333809b6740e62a",
+      "size": 4574,
+      "once": true
     },
     {
       "path": "config/fancymenu/profile.json",
@@ -88,9 +89,19 @@
       "size": 23
     },
     {
+      "path": "mods/creepers-1.0.0.jar",
+      "sha256": "abf674dd3d9479d6fec98d1583fbd74731f6caa2334c60ef105c1b2d34f9f583",
+      "size": 173343
+    },
+    {
       "path": "mods/CustomSkinLoader_Universal-15.1.jar",
       "sha256": "c8769a38b3cc1da2a7b2f5827d1a53a24cd1ef6d0784b1eb545569f5882a2ffb",
       "size": 222917
+    },
+    {
+      "path": "mods/dragonkomodo-1.0.0.jar",
+      "sha256": "cceb3e0398bf7f4b2d6b68a7be5ea96cdfbd7b0bda4a2aa01703a3b13948c0b2",
+      "size": 206899
     },
     {
       "path": "mods/fabric-api-0.166.0-26.3.jar",
@@ -101,6 +112,11 @@
       "path": "mods/fancymenu_fabric_3.10.0_MC_26.3.jar",
       "sha256": "51dcbe820b2c56f8b573b44e21335793f529ddd6c7cc360a8839432f9263fc47",
       "size": 37217009
+    },
+    {
+      "path": "mods/granatemod-1.0.0.jar",
+      "sha256": "50863ed64174380ece133b8555092606711c29657a760eedfd3e5c6df6b7a026",
+      "size": 103811
     },
     {
       "path": "mods/ismah-6.1.1-fabric+26.3.jar",
@@ -123,6 +139,27 @@
       "size": 15922
     },
     {
+      "path": "mods/modmenumobs-1.0.0.jar",
+      "sha256": "efd1c95970f646462d4cc193c4e8e2fa4cc4e216ee7519df3a2ccbef92858c87",
+      "size": 73833
+    },
+    {
+      "path": "mods/modtortugaazombie-1.0.0.jar",
+      "sha256": "bc35db14d5697aa496a7789760848029635f50a86784db4ae4fab91221093735",
+      "size": 19072
+    },
+    {
+      "path": "mods/monosalvaje-1.0.0.jar",
+      "sha256": "0b1da105cc3fd6e693a2dda51a8428ab35e230d09c5bac2fb6bd22c7052cc642",
+      "size": 346349
+    },
+    {
+      "path": "mods/ruleta-1.0.0.jar",
+      "sha256": "017f8a5952a791faa28e5feee8d2516ec02f765c93e5c08bf5abb18070011ed2",
+      "size": 134604958,
+      "url": "https://github.com/naicogg6-coder/naicogg-launcher/releases/download/mods-v1/ruleta-1.0.0.jar"
+    },
+    {
       "path": "mods/shield-parry-1.0.0.jar",
       "sha256": "89d8894422530f15637fe19d3d82100711a2192149adc48d4ee0f97009ce8cc8",
       "size": 14839
@@ -136,6 +173,21 @@
       "path": "mods/spectatordeathmsg-1.0.0.jar",
       "sha256": "6e4c6dbd8fd942b823840f9726115154718c2a3d0398a461dabad913a27151bb",
       "size": 4731354
+    },
+    {
+      "path": "mods/tambaleo-1.0.0.jar",
+      "sha256": "f378e0152c77a319e0d8e33422ac8c2b5c4e5589c618348fe72818cca2d340b2",
+      "size": 15273
+    },
+    {
+      "path": "mods/timer-1.0.0.jar",
+      "sha256": "52876d69ca1564aa8c7f9a6ca0e4dbb2203e9183b6dad9863bf65c56bd902474",
+      "size": 18796
+    },
+    {
+      "path": "mods/totems-1.0.0.jar",
+      "sha256": "d87c50255e3fbc374f4c81e9c2c6ed7938d1b513f30cc19f27a35e0aafbcbd38",
+      "size": 20585
     },
     {
       "path": "mods/watermedia-3.0.1-fabric-26.3.jar",
